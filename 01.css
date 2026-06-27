@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    box-sizing: border-box;
+
+    /* Gradiente de fundo base */
+    background: linear-gradient(180deg, #3a7a34 0%, #79c064 50%, #ffffff 100% );
+    position: relative;
+    overflow-x: hidden;
+}
+canvas {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+h2 {
+    color: white;
+}
+#bird {
+    background-size: contain; /* Faz a imagem caber certinho dentro do bloco */
+}
